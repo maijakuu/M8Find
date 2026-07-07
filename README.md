@@ -7,7 +7,7 @@ detections in a 3D scene, and displays audiowave direction data as an arrow and
 telemetry panel.
 
 The project was created as part of a Blended Intensive Program (BIP) project in
-Spring 2026. It was done in collaboration with Lapland University of Applied Sciences, Fontys University and Technikum Wien. The full project was unfortunately deleted, so the original commit history could not be salvaged. This is a new repository done from a local branch and includes only the frontend of the full project. 
+Spring 2026. It was done in collaboration with Lapland University of Applied Sciences, Fontys University and Technikum Wien. This is a clone of the frontend -branch of the original project, so it does not include all the features of the final version. 
 
 ## Features
 
