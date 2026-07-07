@@ -12,8 +12,8 @@
 #define I2S_PORT I2S_NUM_0
 
 // --- WIFI SETTINGS ---
-#define WIFI_SSID     "Maija"
-#define WIFI_PASSWORD "sanipossu"
+#define WIFI_SSID     "xxxxxxxx"
+#define WIFI_PASSWORD "xxxxxxx"
 
 // --- WEBSOCKET SETTINGS ---
 #define SERVER_PORT 80

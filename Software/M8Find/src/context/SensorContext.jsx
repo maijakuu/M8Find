@@ -22,7 +22,7 @@ export function SensorProvider({ children }) {
   const [audioTimestampMs, setAudioTimestampMs] = useState(null);
 
   useEffect(() => {
-    const ESP_IP = "ws://172.20.10.9/";
+    const ESP_IP = "ws://172.20.10.9/"; //Check from the esp32 the correct ip!
     let ws;
     let cancelled = false;
     let reconnectTimer;

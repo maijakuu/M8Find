@@ -5,8 +5,8 @@
 #include <ArduinoJson.h>
 
 // WiFi tiedot
-#define WIFI_YHTEYS "Maija"
-#define WIFI_SALASANA "sanipossu"
+#define WIFI_YHTEYS "xxxxxxxx"
+#define WIFI_SALASANA "xxxxxxxx"
 
 #define PORTTI 80
 
